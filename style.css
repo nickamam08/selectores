@@ -1,0 +1,37 @@
+#titulo{
+    color: blue;
+    font-size: large;
+    text-align: center;
+}
+
+p{
+    color: rgb(197, 5, 255);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.Amarillo{
+    background-color: rgb(230, 251, 1);
+}
+
+.Azul{
+    background-color: rgb(1, 151, 251);
+    color: white;
+}
+
+#subtitulo{
+    color: rgb(0, 0, 0);
+    text-decoration: underline;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#prueba{
+    background-color: rgb(255, 0, 0);
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    font-size: x-large;
+}
+
+
